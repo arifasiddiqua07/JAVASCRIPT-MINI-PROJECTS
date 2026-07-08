@@ -1,0 +1,35 @@
+body{
+  font-family: Arial;
+}
+
+.todo-input-grid,
+.todo-grid{
+  display:grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap:15px;
+  row-gap:10px;
+}
+.todo-input-grid{
+  margin-bottom: 10px;
+}
+.name-input,
+.date-input{
+  font-size: 14px;
+  padding: 8px ;
+}
+
+.add-button{
+  background-color: rgb(179, 102, 251);
+  border:none;
+  color:white;
+  padding: 2px;
+}
+
+.delete-button{
+  background-color:rgb(255, 74, 74);
+  border:none;
+  color:white;
+  padding: 2px;
+  padding-bottom: 8px;
+  padding-top: 8px;
+}

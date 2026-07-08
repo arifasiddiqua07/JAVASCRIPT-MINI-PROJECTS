@@ -1,0 +1,83 @@
+
+    body{
+      background-color: rgb(250, 151, 215);
+      color:white;
+      font-family:Arial;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      min-height: 100vh;
+    }
+
+    @keyframes glow{
+      0%{
+        text-shadow: 0 0 8px white;
+      }
+      50%{
+        text-shadow: 0 0 25px rgb(254, 91, 232);
+      }
+      100%{
+        text-shadow: 0 0 8px white;
+      }
+    }
+
+    .title{
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 80px;
+      background-color: rgb(69, 199, 255);
+      color: rgb(255, 255, 255);
+      font-family: "Fredoka", sans-serif;
+      /*background: linear-gradient(90deg,#2a2af6,#48d7ff);*/
+      padding: 15px 30px;
+      border-radius: 20px;
+      animation: glow 2s infinite;
+    }
+    .result{
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .moves{
+      font-size: 22px;
+      margin-top: 12px;
+    }
+    .score{
+      font-size: 20px;
+      margin-top: 20px;
+    }
+    .move-icon{
+      height:120px;
+      border-radius: 100px;
+    }
+    .move-button{
+      background-color: white;
+      border-color: rgb(254, 91, 232);
+      border-width: 4px;
+      border-radius: 50px;
+      margin-right:25px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+    }
+    .move-button:hover{
+      transform: scale(1.08);
+    }
+    .move-button:active{
+      transform: scale(0.95);
+    }
+    .reset-button{
+      background-color:white;
+      border:white;
+      padding: 20px;
+      font-size:20px;
+      border-radius:25px;
+      color:rgb(255, 27, 160);
+      margin-top:20px;
+      cursor: pointer;
+      box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+    }
+    .reset-button:active{
+      box-shadow:none;
+    }

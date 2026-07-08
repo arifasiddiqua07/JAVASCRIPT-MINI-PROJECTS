@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM-project</title>
+    <style>
+      body{
+        font-family: Arial;
+      }
+      .subscribe-button{
+        border: none;
+        background-color: rgb(32, 32, 32);
+        color: white;
+        padding: 8px 12px 8px 12px;
+        border-radius:50px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .is-subscribed{
+        color:black;
+        background-color: rgb(225, 225, 225);
+      }
+      .cost-input{
+        font-size:15px;
+        padding: 10px;
+      }
+      .cal-button{
+        background-color: rgb(59, 148, 59);
+        color:white;
+        padding: 12px 15px;
+        border:none;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Youtube Subscribe Button</p>
+    <button onclick="subscribe();" class="js-subscribe-button subscribe-button">Subscribe</button>
+
+    <p>Amazon shipping Calculator</p>
+    <p>shipping is free for Orders above $40 </p>
+    <input placeholder="cost of order" class="js-cost-input cost-input" onkeydown="
+        if (event.key === 'Enter'){
+          calculateTotal();
+        }
+      ">
+    <button class="cal-button" onclick="
+      calculateTotal();
+    ">Calculate</button>
+
+    <p class="js-total-cost"></p>
+
+    <script>
+      function subscribe(){
+        const buttonElement = document.querySelector('.js-subscribe-button');
+        if(buttonElement.innerHTML === 'Subscribe'){
+          buttonElement.innerHTML = 'Subscribed';
+          buttonElement.classList.add('is-subscribed');
+        }else{
+          buttonElement.innerHTML = 'Subscribe';
+          buttonElement.classList.remove('is-subscribed');
+        }
+      }
+
+      function calculateTotal(){
+        const inputelement = document.querySelector('.js-cost-input');
+        let cost = Number(inputelement.value);
+        if(cost<40){
+          cost = cost + 10;
+        }
+        document.querySelector('.js-total-cost').innerHTML=`$${cost}`;
+      }
+    </script>
+  </body>
+</html>
